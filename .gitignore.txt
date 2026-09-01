@@ -1,0 +1,1 @@
+ __pycache__/ *.pyc .ipynb_checkpoints/ PAMAP2_Dataset/ *.csv *.png
